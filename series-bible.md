@@ -26,9 +26,10 @@ status: active
 
 # Gary Wallage Photography Journal — Series Bible
 
-**Author:** Gary Wallage (*Gary Wallage Photography*, Est. Sep 2019 · Swindon, England · `https://www.linkedin.com/in/garywallage/`)  
-**Audience:** LinkedIn readers, fellow photographers, creative technologists, and portrait/lifestyle clients.  
-**Signature Angle:** Photography through an architect's and neurodivergent observer's eye—combining structural composition, disciplined light control, and a lifelong passion for studying facial expressions and genuine human emotion through images.
+**Author:** Gary Wallage (*Gary Wallage Photography*, Est. Sep 2019 · Swindon, Wiltshire · [garywallage.uk](https://garywallage.uk/) · [wedding.garywallage.uk](https://wedding.garywallage.uk/) · [family.garywallage.uk](https://family.garywallage.uk/) · [LinkedIn](https://www.linkedin.com/in/garywallage/))  
+**Business Profile:** ICO-registered boutique documentary photography practice covering Wiltshire, the Cotswolds, Somerset, and the wider UK—intentionally capped at **3–10 weddings per year** for dedicated client care (pre-wedding consultations, engagement/coaching shoots, online galleries) alongside family & lifestyle portraiture, shot on professional **Canon** equipment and lighting.  
+**Audience:** LinkedIn readers, fellow photographers, creative technologists, and wedding/family clients.  
+**Signature Angle:** Photography through an autistic systems-thinker's and architect's eye—combining structural composition, disciplined Canon light control, and a lifelong passion for building a conscious "mental catalogue" of facial expressions and genuine human emotion.
 
 ## Core Editorial Pillars
 1. **Seeing Clearly (The Mental Catalogue):** How studying portraits and micro-expressions through a lens teaches deeper empathy, observation, and visual literacy.
