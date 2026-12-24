@@ -1,5 +1,6 @@
 ---
 series_id: photography-journal
+series_type: photography_blog
 title: Gary Wallage Photography Journal
 author: Gary Wallage
 genre: Photography Blogs / Visual Craft & Human Observation
